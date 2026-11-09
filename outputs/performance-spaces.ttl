@@ -3218,3 +3218,11 @@ presenter:30605 a schema:Organization;
 performance-space:34686 a schema:Place;
   schema:name "Mariposa Folk Festival";
   schema:maximumAttendeeCapacity "10000" .
+
+presenter:34910 a schema:Organization;
+  schema:location performance-space:34911;
+  schema:name "Kemptville Street Piano" .
+
+performance-space:34911 a schema:Place;
+  schema:name "Kemptville Street Piano";
+  schema:maximumAttendeeCapacity "200" .
