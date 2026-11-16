@@ -447,7 +447,7 @@ presenter:831 a schema:Organization;
 
 performance-space:832 a schema:Place;
   schema:name "Legacy Centre";
-  schema:maximumAttendeeCapacity "350" .
+  schema:maximumAttendeeCapacity "250" .
 
 presenter:816 a schema:Organization;
   schema:location performance-space:833;
@@ -3120,14 +3120,6 @@ performance-space:34315 a schema:Place;
   schema:name "Churchill Square";
   schema:maximumAttendeeCapacity "500" .
 
-presenter:34318 a schema:Organization;
-  schema:location performance-space:34319;
-  schema:name "Yukon Arts Centre" .
-
-performance-space:34319 a schema:Place;
-  schema:name "Yukon Arts Centre ";
-  schema:maximumAttendeeCapacity "418" .
-
 presenter:34321 a schema:Organization;
   schema:location performance-space:34322;
   schema:name "Hillside Community Festival of Guelph" .
@@ -3226,3 +3218,125 @@ presenter:34910 a schema:Organization;
 performance-space:34911 a schema:Place;
   schema:name "Kemptville Street Piano";
   schema:maximumAttendeeCapacity "200" .
+
+presenter:34977 a schema:Organization;
+  schema:location performance-space:34978;
+  schema:name "Live from the Rock Folk Festival" .
+
+performance-space:34978 a schema:Place;
+  schema:name "Pull-a-Log Park";
+  schema:maximumAttendeeCapacity "5000" .
+
+presenter:34979 a schema:Organization;
+  schema:location performance-space:34980;
+  schema:name "Salmon Arm Folk Music Society" .
+
+performance-space:34980 a schema:Place;
+  schema:name "Salmon Arm ROOTSandBLUES Festival";
+  schema:maximumAttendeeCapacity "10000" .
+
+presenter:985 a schema:Organization;
+  schema:location performance-space:34981;
+  schema:name "Glasgow Square Theatre" .
+
+performance-space:34981 a schema:Place;
+  schema:name "Main Theatre" .
+
+presenter:35035 a schema:Organization;
+  schema:location performance-space:35036;
+  schema:name "Canmore Folk Festival" .
+
+performance-space:35036 a schema:Place;
+  schema:name "Canmore Centennial Park";
+  schema:sameAs wd:Q133872084, adr:K2-5810;
+  schema:maximumAttendeeCapacity "6000" .
+
+presenter:35037 a schema:Organization;
+  schema:location performance-space:35038;
+  schema:name "Red Bird" .
+
+performance-space:35038 a schema:Place;
+  schema:name "Red Bird";
+  schema:maximumAttendeeCapacity "80" .
+
+presenter:35039 a schema:Organization;
+  schema:location performance-space:35040;
+  schema:name "AlgomaTrad" .
+
+performance-space:35040 a schema:Place;
+  schema:name "AlgomaTrad Centre";
+  schema:maximumAttendeeCapacity "150" .
+
+presenter:35041 a schema:Organization;
+  schema:location performance-space:35042;
+  schema:name "Harrison Festival Society" .
+
+performance-space:35042 a schema:Place;
+  schema:name "Harrison Memorial Hall";
+  schema:maximumAttendeeCapacity "200" .
+
+presenter:35043 a schema:Organization;
+  schema:location performance-space:35044;
+  schema:name "Cornwall Concert Series Association" .
+
+performance-space:35044 a schema:Place;
+  schema:name "Aultsville Theatre";
+  schema:sameAs adr:K4-309;
+  schema:maximumAttendeeCapacity "669" .
+
+presenter:35046 a schema:Organization;
+  schema:location performance-space:35047;
+  schema:name "Starbelly Jam Music Festival" .
+
+performance-space:35047 a schema:Place;
+  schema:name "Crawford Bay Park";
+  schema:maximumAttendeeCapacity "2500" .
+
+presenter:35048 a schema:Organization;
+  schema:location performance-space:35049;
+  schema:name "Village en chanson de Petite-Vallée" .
+
+performance-space:35049 a schema:Place;
+  schema:name "Théâtre de la Vieille Forge (Chapiteau)";
+  schema:sameAs wd:Q111668926, adr:K22-54;
+  schema:maximumAttendeeCapacity "380" .
+
+presenter:35050 a schema:Organization;
+  schema:location performance-space:35051;
+  schema:name "Test Organization" .
+
+performance-space:35051 a schema:Place;
+  schema:name "Test Space";
+  schema:maximumAttendeeCapacity "1000" .
+
+presenter:35073 a schema:Organization;
+  schema:location performance-space:35074;
+  schema:name "DownbeatLive Inc." .
+
+performance-space:35074 a schema:Place;
+  schema:name "Stephen Leacock Theatre of Performing Arts";
+  schema:sameAs wd:Q135907963, adr:K2-6057;
+  schema:maximumAttendeeCapacity "295" .
+
+presenter:35075 a schema:Organization;
+  schema:location performance-space:35076;
+  schema:name "Yukon Gold Folk Club" .
+
+performance-space:35076 a schema:Place;
+  schema:name "The Sally Wismer Gallery";
+  schema:maximumAttendeeCapacity "50" .
+
+presenter:35077 a schema:Organization;
+  schema:location performance-space:35078;
+  schema:name "River & Sky Music/Camping Festival" .
+
+performance-space:35078 a schema:Place;
+  schema:name "Fishers' Paradise" .
+
+presenter:142 a schema:Organization;
+  schema:location performance-space:35080;
+  schema:name "Sanderson Centre for the Performing Arts" .
+
+performance-space:35080 a schema:Place;
+  schema:name "Sanderson Centre On Stage";
+  schema:maximumAttendeeCapacity "120" .
