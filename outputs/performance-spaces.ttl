@@ -2929,7 +2929,7 @@ performance-space:30287 a schema:Place;
   schema:maximumAttendeeCapacity "50" .
 
 presenter:3685 a schema:Organization;
-  schema:location performance-space:30330;
+  schema:location performance-space:30330, performance-space:35325;
   schema:name "Fish Creek Concerts" .
 
 performance-space:30330 a schema:Place;
@@ -3340,3 +3340,47 @@ presenter:142 a schema:Organization;
 performance-space:35080 a schema:Place;
   schema:name "Sanderson Centre On Stage";
   schema:maximumAttendeeCapacity "120" .
+
+presenter:2672 a schema:Organization;
+  schema:location performance-space:35149;
+  schema:name "Dekker Centre" .
+
+performance-space:35149 a schema:Place;
+  schema:name "Gordon Tootoosis Memorial Theatre";
+  schema:sameAs wd:Q136089757, adr:K2-6093;
+  schema:maximumAttendeeCapacity "374" .
+
+presenter:35288 a schema:Organization;
+  schema:location performance-space:35289;
+  schema:name "Calgary Folk Music Festival" .
+
+performance-space:35289 a schema:Place;
+  schema:name "Festival Hall";
+  schema:maximumAttendeeCapacity "200" .
+
+presenter:35290 a schema:Organization;
+  schema:location performance-space:35292, performance-space:35293, performance-space:35294,
+    performance-space:35295;
+  schema:name "National Arts Centre" .
+
+performance-space:35292 a schema:Place;
+  schema:name "Southam Hall";
+  schema:sameAs wd:Q111724573, adr:K11-20;
+  schema:maximumAttendeeCapacity "2065" .
+
+performance-space:35293 a schema:Place;
+  schema:name "Babs Asper Theatre";
+  schema:sameAs wd:Q106625804, adr:K11-16;
+  schema:maximumAttendeeCapacity "897" .
+
+performance-space:35294 a schema:Place;
+  schema:name "Studio";
+  schema:maximumAttendeeCapacity "305" .
+
+performance-space:35295 a schema:Place;
+  schema:name "4th Stage";
+  schema:maximumAttendeeCapacity "150" .
+
+performance-space:35325 a schema:Place;
+  schema:name "National Music Centre Performance Hall";
+  schema:sameAs wd:Q136788585, adr:K2-6505 .
