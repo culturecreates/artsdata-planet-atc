@@ -2591,7 +2591,7 @@ performance-space:23717 a schema:Place;
 
 performance-space:23879 a schema:Place;
   schema:name "Culture & Events Centre - Seating Configuration 3";
-  schema:maximumAttendeeCapacity "380" .
+  schema:maximumAttendeeCapacity "410" .
 
 presenter:4093 a schema:Organization;
   schema:location performance-space:23969;
@@ -3213,10 +3213,10 @@ performance-space:34686 a schema:Place;
 
 presenter:34910 a schema:Organization;
   schema:location performance-space:34911;
-  schema:name "Kemptville Street Piano" .
+  schema:name "Kemptville Street Piano and Rural Circuit" .
 
 performance-space:34911 a schema:Place;
-  schema:name "Kemptville Street Piano";
+  schema:name "Kemptville Street Piano and Rural Circuit";
   schema:maximumAttendeeCapacity "200" .
 
 presenter:34977 a schema:Organization;
@@ -3384,3 +3384,397 @@ performance-space:35295 a schema:Place;
 performance-space:35325 a schema:Place;
   schema:name "National Music Centre Performance Hall";
   schema:sameAs wd:Q136788585, adr:K2-6505 .
+
+presenter:35372 a schema:Organization;
+  schema:location performance-space:35373;
+  schema:name "Creative City Centre" .
+
+performance-space:35373 a schema:Place;
+  schema:name "Creative City Centre";
+  schema:maximumAttendeeCapacity "70" .
+
+presenter:35374 a schema:Organization;
+  schema:location performance-space:35375;
+  schema:name "Victoria Playhouse Inc." .
+
+performance-space:35375 a schema:Place;
+  schema:name "The Victoria Playhouse";
+  schema:maximumAttendeeCapacity "154" .
+
+presenter:35376 a schema:Organization;
+  schema:location performance-space:35377;
+  schema:name "Acoustic Harvest" .
+
+performance-space:35377 a schema:Place;
+  schema:name "St Paul's United Church";
+  schema:maximumAttendeeCapacity "251" .
+
+presenter:35380 a schema:Organization;
+  schema:location performance-space:35381;
+  schema:name "The Works Art & Design Festival" .
+
+performance-space:35381 a schema:Place;
+  schema:name "Sir Winston Churchill Square";
+  schema:maximumAttendeeCapacity "200" .
+
+presenter:35384 a schema:Organization;
+  schema:location performance-space:35385;
+  schema:name "La nouvelle société" .
+
+performance-space:35385 a schema:Place;
+  schema:name "Théâtre du Vieux-Terrebonne";
+  schema:maximumAttendeeCapacity "656" .
+
+presenter:35386 a schema:Organization;
+  schema:location performance-space:35387, performance-space:35388;
+  schema:name "Harbourfront Centre" .
+
+performance-space:35387 a schema:Place;
+  schema:name "Harbourfront centre Theatre";
+  schema:maximumAttendeeCapacity "353" .
+
+performance-space:35388 a schema:Place;
+  schema:name "Concert Stage";
+  schema:maximumAttendeeCapacity "2000" .
+
+presenter:35447 a schema:Organization;
+  schema:location performance-space:35448;
+  schema:name "Boxwood Festival Society" .
+
+performance-space:35448 a schema:Place;
+  schema:name "United Church Lunenburg ";
+  schema:maximumAttendeeCapacity "400" .
+
+presenter:35450 a schema:Organization;
+  schema:location performance-space:35451;
+  schema:name "Festival Musique Du Bout Du Monde" .
+
+performance-space:35451 a schema:Place;
+  schema:name "Festival Musique du Bout du Monde";
+  schema:maximumAttendeeCapacity "3200" .
+
+presenter:35452 a schema:Organization;
+  schema:location performance-space:35453;
+  schema:name "Akousma" .
+
+performance-space:35453 a schema:Place;
+  schema:name "Usine C";
+  schema:maximumAttendeeCapacity "200" .
+
+presenter:35458 a schema:Organization;
+  schema:location performance-space:35459;
+  schema:name "L'Illusion" .
+
+performance-space:35459 a schema:Place;
+  schema:name "L'Illusion";
+  schema:maximumAttendeeCapacity "120" .
+
+presenter:35460 a schema:Organization;
+  schema:location performance-space:35461;
+  schema:name "Centre des arts Juliette-Lassonde" .
+
+performance-space:35461 a schema:Place;
+  schema:name "Salle Desjardins";
+  schema:maximumAttendeeCapacity "688" .
+
+presenter:35463 a schema:Organization;
+  schema:location performance-space:35464, performance-space:35465, performance-space:35466;
+  schema:name "BC Movement Arts Society" .
+
+performance-space:35464 a schema:Place;
+  schema:name "Sointula Finnish Organizational Hall";
+  schema:maximumAttendeeCapacity "70" .
+
+performance-space:35465 a schema:Place;
+  schema:name "Regier Theatre";
+  schema:maximumAttendeeCapacity "200" .
+
+performance-space:35466 a schema:Place;
+  schema:name "Tidemark Theatre";
+  schema:maximumAttendeeCapacity "460" .
+
+presenter:35462 a schema:Organization;
+  schema:location performance-space:35480, performance-space:35481, performance-space:35482,
+    performance-space:35483, performance-space:35486, performance-space:35487, performance-space:35488;
+  schema:name "Caravan World Rhythms Society" .
+
+performance-space:35480 a schema:Place;
+  schema:name "York Theatre";
+  schema:maximumAttendeeCapacity "425" .
+
+performance-space:35481 a schema:Place;
+  schema:name "Fox Cabaret";
+  schema:sameAs wd:Q38377978, adr:K11-87;
+  schema:maximumAttendeeCapacity "250" .
+
+performance-space:35482 a schema:Place;
+  schema:name "Centennial Theatre";
+  schema:sameAs wd:Q130278472, adr:K2-5479;
+  schema:maximumAttendeeCapacity "660" .
+
+performance-space:35483 a schema:Place;
+  schema:name "Charlie White Theatre";
+  schema:sameAs wd:Q127382592, adr:K2-6105;
+  schema:maximumAttendeeCapacity "247" .
+
+performance-space:35486 a schema:Place;
+  schema:name "First Church of Christ, Scientist Victoria";
+  schema:sameAs adr:K4-273;
+  schema:maximumAttendeeCapacity "304" .
+
+performance-space:35487 a schema:Place;
+  schema:name "University Farquhar Auditorium";
+  schema:sameAs wd:Q122170467, adr:K2-5491;
+  schema:maximumAttendeeCapacity "1005" .
+
+performance-space:35488 a schema:Place;
+  schema:name "Orpheum Auditorium";
+  schema:sameAs wd:Q138568829, adr:K2-6944;
+  schema:maximumAttendeeCapacity "2652" .
+
+presenter:34316 a schema:Organization;
+  schema:location performance-space:35495;
+  schema:name "Eden Mills Writers' Festival" .
+
+performance-space:35495 a schema:Place;
+  schema:name "Eden Mills";
+  schema:maximumAttendeeCapacity "2000" .
+
+presenter:35497 a schema:Organization;
+  schema:location performance-space:35498, performance-space:35522, performance-space:35523,
+    performance-space:35524;
+  schema:name "SweetWater Music Festival" .
+
+performance-space:35498 a schema:Place;
+  schema:name "Harmony Centre Owen Sound";
+  schema:maximumAttendeeCapacity "500" .
+
+presenter:35499 a schema:Organization;
+  schema:location performance-space:35500;
+  schema:name "VALSPEC" .
+
+performance-space:35500 a schema:Place;
+  schema:name "Salle Albert-Dumouchel";
+  schema:sameAs wd:Q107015485, adr:K2-206;
+  schema:maximumAttendeeCapacity "814" .
+
+presenter:35502 a schema:Organization;
+  schema:location performance-space:35506;
+  schema:name "Belfry Theatre" .
+
+performance-space:35506 a schema:Place;
+  schema:name "Patrick Stewart Theatre";
+  schema:maximumAttendeeCapacity "270" .
+
+presenter:30168 a schema:Organization;
+  schema:location performance-space:35512;
+  schema:name "Festival of Dance Annapolis Royal" .
+
+performance-space:35512 a schema:Place;
+  schema:name "King's Theatre";
+  schema:maximumAttendeeCapacity "220" .
+
+presenter:30164 a schema:Organization;
+  schema:location performance-space:35513;
+  schema:name "Mandoline Hybride" .
+
+performance-space:35513 a schema:Place;
+  schema:name "Maison de la Culture de Sainte-Anne-des-Monts";
+  schema:sameAs adr:K5-678;
+  schema:maximumAttendeeCapacity "250" .
+
+presenter:35515 a schema:Organization;
+  schema:location performance-space:35516;
+  schema:name "Songwriters and Storytellers Society" .
+
+performance-space:35516 a schema:Place;
+  schema:name "Pomquet Hall";
+  schema:maximumAttendeeCapacity "220" .
+
+presenter:35517 a schema:Organization;
+  schema:location performance-space:35518, performance-space:35519, performance-space:35520;
+  schema:name "Diffusion Momentum" .
+
+performance-space:35518 a schema:Place;
+  schema:name "Le Carré 150";
+  schema:sameAs wd:Q135193235, adr:K11-255;
+  schema:maximumAttendeeCapacity "150" .
+
+performance-space:35519 a schema:Place;
+  schema:name "Cabaret";
+  schema:maximumAttendeeCapacity "280" .
+
+performance-space:35520 a schema:Place;
+  schema:name "Lemaire";
+  schema:maximumAttendeeCapacity "855" .
+
+performance-space:35522 a schema:Place;
+  schema:name "Historic Leith Church";
+  schema:sameAs wd:Q137926196, adr:K2-6488;
+  schema:maximumAttendeeCapacity "178" .
+
+performance-space:35523 a schema:Place;
+  schema:name "Georgian Shores United Church Sanctuary";
+  schema:sameAs wd:Q137926140, adr:K2-6487;
+  schema:maximumAttendeeCapacity "700" .
+
+performance-space:35524 a schema:Place;
+  schema:name "Heartwood Concert Hall";
+  schema:maximumAttendeeCapacity "118" .
+
+presenter:35591 a schema:Organization;
+  schema:location performance-space:35592;
+  schema:name "Dancing on the Edge" .
+
+performance-space:35592 a schema:Place;
+  schema:name "Firehall Arts Centre";
+  schema:maximumAttendeeCapacity "136" .
+
+presenter:35593 a schema:Organization;
+  schema:location performance-space:35594;
+  schema:name "Rotary Arts Centre" .
+
+performance-space:35594 a schema:Place;
+  schema:name "Rotary Arts Centre";
+  schema:maximumAttendeeCapacity "100" .
+
+presenter:35595 a schema:Organization;
+  schema:location performance-space:35596;
+  schema:name "Chants de Vielles" .
+
+performance-space:35596 a schema:Place;
+  schema:name "Maison de la culture Eulalie-Durocher";
+  schema:maximumAttendeeCapacity "50" .
+
+presenter:35597 a schema:Organization;
+  schema:location performance-space:35598;
+  schema:name "Festival de musique Trad Val-d’Or" .
+
+performance-space:35598 a schema:Place;
+  schema:name " Polyvalente Le Carrefour de Val d'Or";
+  schema:sameAs adr:K5-1498;
+  schema:maximumAttendeeCapacity "600" .
+
+presenter:35603 a schema:Organization;
+  schema:location performance-space:35604;
+  schema:name "PRODG" .
+
+performance-space:35604 a schema:Place;
+  schema:name "Le Monastère";
+  schema:maximumAttendeeCapacity "400" .
+
+presenter:35606 a schema:Organization;
+  schema:location performance-space:35607;
+  schema:name "Beneath the Arch Concert Series" .
+
+performance-space:35607 a schema:Place;
+  schema:name "Flare and Derrick Community Hall";
+  schema:maximumAttendeeCapacity "280" .
+
+presenter:35612 a schema:Organization;
+  schema:location performance-space:35613;
+  schema:name "Unite the Arts Society" .
+
+performance-space:35613 a schema:Place;
+  schema:name "Ignite the Arts Festival Multi-venue indoor event";
+  schema:maximumAttendeeCapacity "250" .
+
+presenter:35618 a schema:Organization;
+  schema:location performance-space:35619;
+  schema:name "Home County Folk League" .
+
+performance-space:35619 a schema:Place;
+  schema:name "Victoria Park";
+  schema:maximumAttendeeCapacity "100000" .
+
+presenter:895 a schema:Organization;
+  schema:location performance-space:35620;
+  schema:name "Yukon Arts Centre" .
+
+performance-space:35620 a schema:Place;
+  schema:name "Yukon Arts Centre";
+  schema:sameAs wd:Q8060815, adr:K5-633;
+  schema:maximumAttendeeCapacity "418" .
+
+presenter:4092 a schema:Organization;
+  schema:location performance-space:35621;
+  schema:name "Shadbolt Centre for the Arts" .
+
+performance-space:35621 a schema:Place;
+  schema:name "Main Stage Theatre";
+  schema:maximumAttendeeCapacity "340" .
+
+presenter:1240 a schema:Organization;
+  schema:location performance-space:35622;
+  schema:name "Neighbourhood Dance Works" .
+
+performance-space:35622 a schema:Place;
+  schema:name "LSPU Hall";
+  schema:sameAs wd:Q15241073, adr:K2-6101;
+  schema:maximumAttendeeCapacity "190" .
+
+presenter:30077 a schema:Organization;
+  schema:location performance-space:35634, performance-space:35635, performance-space:35636;
+  schema:name "Danse Danse" .
+
+performance-space:35634 a schema:Place;
+  schema:name "Place des Arts - Grand";
+  schema:maximumAttendeeCapacity "1450" .
+
+performance-space:35635 a schema:Place;
+  schema:name "Place des Arts - Moyen";
+  schema:maximumAttendeeCapacity "800" .
+
+performance-space:35636 a schema:Place;
+  schema:name "Place des Arts - Petit";
+  schema:maximumAttendeeCapacity "305" .
+
+presenter:35638 a schema:Organization;
+  schema:location performance-space:35639;
+  schema:name "Springtide Music Festival" .
+
+performance-space:35639 a schema:Place;
+  schema:name "Uxbridge Music Hall";
+  schema:maximumAttendeeCapacity "300" .
+
+presenter:35641 a schema:Organization;
+  schema:location performance-space:35642;
+  schema:name "Maison de la culture de Gatineau" .
+
+performance-space:35642 a schema:Place;
+  schema:name "Salle Odyssée";
+  schema:sameAs wd:Q107015498, adr:K2-197;
+  schema:maximumAttendeeCapacity "830" .
+
+presenter:35646 a schema:Organization;
+  schema:location performance-space:35647;
+  schema:name "Centre culturel Desjardins de Joliette" .
+
+performance-space:35647 a schema:Place;
+  schema:name "Centre culturel Desjardins";
+  schema:sameAs adr:K11-243;
+  schema:maximumAttendeeCapacity "775" .
+
+presenter:35648 a schema:Organization;
+  schema:location performance-space:35649;
+  schema:name "Jazz Winnipeg" .
+
+performance-space:35649 a schema:Place;
+  schema:name "Fort Garry Hotel";
+  schema:maximumAttendeeCapacity "160" .
+
+presenter:35648 a schema:Organization;
+  schema:location performance-space:35650;
+  schema:name "Jazz Winnipeg" .
+
+performance-space:35650 a schema:Place;
+  schema:name "Desautels Concert Hall";
+  schema:maximumAttendeeCapacity "400" .
+
+presenter:34976 a schema:Organization;
+  schema:location performance-space:35686;
+  schema:name "Sleeping Giant Folk Music Society" .
+
+performance-space:35686 a schema:Place;
+  schema:name "Italian Cultural Centre Thunder Bay, ON";
+  schema:maximumAttendeeCapacity "300" .
