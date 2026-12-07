@@ -661,14 +661,6 @@ performance-space:1287 a schema:Place;
   schema:name "Seacaps Memorial Park";
   schema:maximumAttendeeCapacity "1500" .
 
-presenter:766 a schema:Organization;
-  schema:location performance-space:1288;
-  schema:name "Whitecourt and Woodlands Performing Arts Society" .
-
-performance-space:1288 a schema:Place;
-  schema:name "Allan & Jean Millar Centre";
-  schema:maximumAttendeeCapacity "904" .
-
 presenter:787 a schema:Organization;
   schema:location performance-space:1297;
   schema:name "Gallery House Concerts Society" .
@@ -1273,15 +1265,14 @@ performance-space:3074 a schema:Place;
   schema:name "Carman Active Living Centre";
   schema:maximumAttendeeCapacity "225" .
 
-presenter:3071 schema:name "Golden Prairie Arts Council" .
-
 presenter:1586 a schema:Organization;
-  schema:location performance-space:3080;
-  schema:name "Kaleidoscope Concerts" .
+  schema:location performance-space:3080 .
 
 performance-space:3080 a schema:Place;
   schema:name "ArtsForward";
   schema:maximumAttendeeCapacity "60" .
+
+presenter:1586 schema:name "Kaleidoscope Concerts" .
 
 presenter:1578 a schema:Organization;
   schema:location performance-space:3081, performance-space:3082, performance-space:3083;
@@ -3756,25 +3747,126 @@ performance-space:35647 a schema:Place;
   schema:maximumAttendeeCapacity "775" .
 
 presenter:35648 a schema:Organization;
-  schema:location performance-space:35649;
+  schema:location performance-space:35649, performance-space:35650;
   schema:name "Jazz Winnipeg" .
 
 performance-space:35649 a schema:Place;
   schema:name "Fort Garry Hotel";
   schema:maximumAttendeeCapacity "160" .
 
-presenter:35648 a schema:Organization;
-  schema:location performance-space:35650;
-  schema:name "Jazz Winnipeg" .
-
 performance-space:35650 a schema:Place;
   schema:name "Desautels Concert Hall";
   schema:maximumAttendeeCapacity "400" .
 
 presenter:34976 a schema:Organization;
-  schema:location performance-space:35686;
-  schema:name "Sleeping Giant Folk Music Society" .
+  schema:location performance-space:35686 .
 
 performance-space:35686 a schema:Place;
   schema:name "Italian Cultural Centre Thunder Bay, ON";
   schema:maximumAttendeeCapacity "300" .
+
+presenter:34976 schema:name "Sleeping Giant Folk Music Society" .
+
+presenter:30164 a schema:Organization;
+  schema:location performance-space:35801;
+  schema:name "Mandoline Hybride" .
+
+performance-space:35801 a schema:Place;
+  schema:name "In situ Marsoui";
+  schema:maximumAttendeeCapacity "80" .
+
+presenter:35840 a schema:Organization;
+  schema:location performance-space:35841;
+  schema:name "Crane Creations Theatre Co." .
+
+performance-space:35841 a schema:Place;
+  schema:name "Maja Prentice Theatre";
+  schema:maximumAttendeeCapacity "201" .
+
+presenter:35599 a schema:Organization;
+  schema:location performance-space:35842;
+  schema:name "Domaine Forget" .
+
+performance-space:35842 a schema:Place;
+  schema:name "Salle de concert du Domaine Forget de Charlevoix";
+  schema:sameAs wd:Q124673658, adr:K16-302;
+  schema:maximumAttendeeCapacity "604" .
+
+presenter:29636 a schema:Organization;
+  schema:location performance-space:35868, performance-space:35869;
+  schema:name "Arts On" .
+
+performance-space:35868 a schema:Place;
+  schema:name "Garibaldi theatre";
+  schema:maximumAttendeeCapacity "282" .
+
+performance-space:35869 a schema:Place;
+  schema:name "Clarke Theatre";
+  schema:sameAs wd:Q131749678, adr:K2-6110;
+  schema:maximumAttendeeCapacity "600" .
+
+presenter:35288 a schema:Organization;
+  schema:location performance-space:35914;
+  schema:name "Calgary Folk Music Festival" .
+
+performance-space:35914 a schema:Place;
+  schema:name "ATB Mainstage";
+  schema:sameAs wd:Q137733911, adr:K2-6429;
+  schema:maximumAttendeeCapacity "12000" .
+
+presenter:35920 a schema:Organization;
+  schema:location performance-space:35921;
+  schema:name "Canada Ireland Foundation" .
+
+performance-space:35921 a schema:Place;
+  schema:name "Main Space at the Corleck";
+  schema:maximumAttendeeCapacity "150" .
+
+presenter:35922 a schema:Organization;
+  schema:location performance-space:35923;
+  schema:name "The Royal Conservatory of Music" .
+
+performance-space:35923 a schema:Place;
+  schema:name "Koerner Hall";
+  schema:sameAs wd:Q130355195, adr:K2-5367;
+  schema:maximumAttendeeCapacity "1135" .
+
+presenter:35924 a schema:Organization;
+  schema:location performance-space:35925;
+  schema:name "VERSe Ottawa" .
+
+performance-space:35925 a schema:Place;
+  schema:name "Club SAW";
+  schema:maximumAttendeeCapacity "125" .
+
+presenter:35926 a schema:Organization;
+  schema:location performance-space:35927, performance-space:35928, performance-space:35929;
+  schema:name "IRL Festival" .
+
+performance-space:35927 a schema:Place;
+  schema:name "Registry Theatre";
+  schema:maximumAttendeeCapacity "165" .
+
+performance-space:35928 a schema:Place;
+  schema:name "Walper Hotel Crystal Ballroom";
+  schema:maximumAttendeeCapacity "300" .
+
+performance-space:35929 a schema:Place;
+  schema:name "Conrad Centre";
+  schema:maximumAttendeeCapacity "400" .
+
+presenter:35930 a schema:Organization;
+  schema:location performance-space:35931;
+  schema:name "Centre d'experimentation musical" .
+
+performance-space:35931 a schema:Place;
+  schema:name "Studio Desjardins du CEM";
+  schema:maximumAttendeeCapacity "280" .
+
+presenter:30163 a schema:Organization;
+  schema:location performance-space:35934;
+  schema:name "Festival des Arts de Saint-Sauveur" .
+
+performance-space:35934 a schema:Place;
+  schema:name "Grand Chapiteau FASS";
+  schema:maximumAttendeeCapacity "594" .
