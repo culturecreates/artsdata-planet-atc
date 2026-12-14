@@ -2527,7 +2527,9 @@ presenter:21286 a schema:Organization;
   schema:name "Banff Centre for Arts and Creativity" .
 
 performance-space:21287 a schema:Place;
-  schema:name "The Theatre" .
+  schema:name "Jenny Belzberg Theatre";
+  schema:sameAs wd:Q133872222, adr:K2-5813;
+  schema:maximumAttendeeCapacity "571" .
 
 performance-space:22180 a schema:Place;
   schema:name "Vancouver Playhouse ";
@@ -2547,13 +2549,14 @@ performance-space:22418 a schema:Place;
   schema:maximumAttendeeCapacity "160" .
 
 presenter:16770 a schema:Organization;
-  schema:location performance-space:23486;
-  schema:name "Pender Island Concert Society" .
+  schema:location performance-space:23486 .
 
 performance-space:23486 a schema:Place;
   schema:name "Pender Islands Community Hall";
   schema:sameAs wd:Q130398983, adr:K2-5521;
   schema:maximumAttendeeCapacity "120" .
+
+presenter:16770 schema:name "Pender Island Concert Society" .
 
 presenter:766 a schema:Organization;
   schema:location performance-space:23560, performance-space:23879, performance-space:30450;
@@ -3758,14 +3761,15 @@ performance-space:35650 a schema:Place;
   schema:name "Desautels Concert Hall";
   schema:maximumAttendeeCapacity "400" .
 
+presenter:35648 schema:name "Jazz Winnipeg" .
+
 presenter:34976 a schema:Organization;
-  schema:location performance-space:35686 .
+  schema:location performance-space:35686;
+  schema:name "Sleeping Giant Folk Music Society" .
 
 performance-space:35686 a schema:Place;
   schema:name "Italian Cultural Centre Thunder Bay, ON";
   schema:maximumAttendeeCapacity "300" .
-
-presenter:34976 schema:name "Sleeping Giant Folk Music Society" .
 
 presenter:30164 a schema:Organization;
   schema:location performance-space:35801;
@@ -3804,15 +3808,6 @@ performance-space:35869 a schema:Place;
   schema:name "Clarke Theatre";
   schema:sameAs wd:Q131749678, adr:K2-6110;
   schema:maximumAttendeeCapacity "600" .
-
-presenter:35288 a schema:Organization;
-  schema:location performance-space:35914;
-  schema:name "Calgary Folk Music Festival" .
-
-performance-space:35914 a schema:Place;
-  schema:name "ATB Mainstage";
-  schema:sameAs wd:Q137733911, adr:K2-6429;
-  schema:maximumAttendeeCapacity "12000" .
 
 presenter:35920 a schema:Organization;
   schema:location performance-space:35921;
@@ -3870,3 +3865,27 @@ presenter:30163 a schema:Organization;
 performance-space:35934 a schema:Place;
   schema:name "Grand Chapiteau FASS";
   schema:maximumAttendeeCapacity "594" .
+
+presenter:35288 a schema:Organization;
+  schema:location performance-space:35988;
+  schema:name "Calgary Folk Music Festival" .
+
+performance-space:35988 a schema:Place;
+  schema:name "Calgary Folk Music Festival ";
+  schema:maximumAttendeeCapacity "9000" .
+
+presenter:21286 a schema:Organization;
+  schema:location performance-space:36204, performance-space:36205, performance-space:36206;
+  schema:name "Banff Centre for Arts and Creativity" .
+
+performance-space:36204 a schema:Place;
+  schema:name "Margaret Greenham Theatre";
+  schema:maximumAttendeeCapacity "220" .
+
+performance-space:36205 a schema:Place;
+  schema:name "CLVB'33";
+  schema:maximumAttendeeCapacity "150" .
+
+performance-space:36206 a schema:Place;
+  schema:name "Rolston Recital Hall";
+  schema:maximumAttendeeCapacity "220" .
