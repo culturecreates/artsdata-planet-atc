@@ -972,21 +972,7 @@ tour:1599-827 a schema:Event;
 tour:1613-834 a schema:Event;
   schema:name "BJM Mixed Repertoire";
   schema:startDate "2023-10-25T19:30:00"^^xsd:dateTime;
-  schema:description """<p>Ballets Jazz Montreal is a contemporary dance repertory company, which, under the artistic direction of Alexandra Damiani, creates, produces, and presents on local, national, and international stages.</p>
-
-<p>The company engages internationally renowned choreographers to develop their own research in line with the company’s identity and generates a repertoire that is both exclusive to the company and accessible to all audiences. The company’s impressive roster of talented and influential choreographers includes Crystal Pite, Aszure Barton, Mauro Bigonzetti, Andonis Foniadakis, Itzik Galili, Annabelle Lopez Ochoa, Barak Marshall, Benjamin Millepied, Ihsan Rustem, Anne Plamondon and Juliano Nunes, to name a few. As an ambassador of Quebec dance to the world, Ballets Jazz Montreal offers an artistic product that is explosive, original, accessible, and noted for the excellence of its performance.</p>
-
-<p>All of Ballet Jazz Montreal’s work brings an element of humanity, fearlessness, and emotion in addition to the highly technical skill that each dance requires. Additionally, each piece is nuanced, multilayered and often multidisciplinary – combining other artistic disciplines such as theatre, video, and music. With accessibility and quality as key values, the company successfully integrates pleasure and humanity into their strong, expressive, and demanding pieces. Moreover, the distinct personalities and high caliber of its performers further add to the quality that is expected from the company and play a key role in maintaining the company’s reputation and influence in the dance world.</p>
-
-<p>Among the artistic directors of the company who have greatly marked its evolution, company founder Geneviève Salbaing, driven by her visceral love of dance, led Ballets Jazz Montreal with passion and determination for over 20 years. Upon his appointment as artistic director in 1998, Louis Robitaille, reoriented the company towards an audience curious to discover new choreographic forms. In June 2021, Alexandra Damiani took over the artistic direction and will carry out the company’s mission and vision into the future.</p>
-
-<p>Through their productions, performances, and educational activities, Ballets Jazz Montreal encourages discovery, stimulates imagination, and shares their passion for this discipline to all its audiences – both local and abroad. With more than 2,600 performances in 68 countries and an audience of over 2.8 million, Ballets Jazz Montréal is considered one of the world’s leading ambassadors of Quebec dance and artistic vitality.</p>
-
-<p>In 2016, the Prix Rideau Hommage was awarded to the company and its artistic director at the time, Louis Robitaille, in recognition of BJM’s impact and continued presence on Quebec stages.</p>
-
-<p>In 2020, the company received the Prix de la danse de Montréal for the category of international dissemination presented by CINARS.</p>
-
-<p>In this 2021-2022 season, the company celebrates 50 years of creating, exploring, boundary pushing, and connecting with its audiences.</p>""";
+  schema:description "<p>Ballets Jazz Montreal is a contemporary dance repertory company, which, under the artistic direction of Alexandra Damiani, creates, produces, and presents on local, national, and international stages.</p><p>The company engages internationally renowned choreographers to develop their own research in line with the company’s identity and generates a repertoire that is both exclusive to the company and accessible to all audiences. The company’s impressive roster of talented and influential choreographers includes Crystal Pite, Aszure Barton, Mauro Bigonzetti, Andonis Foniadakis, Itzik Galili, Annabelle Lopez Ochoa, Barak Marshall, Benjamin Millepied, Ihsan Rustem, Anne Plamondon and Juliano Nunes, to name a few. As an ambassador of Quebec dance to the world, Ballets Jazz Montreal offers an artistic product that is explosive, original, accessible, and noted for the excellence of its performance.</p><p>All of Ballet Jazz Montreal’s work brings an element of humanity, fearlessness, and emotion in addition to the highly technical skill that each dance requires. Additionally, each piece is nuanced, multilayered and often multidisciplinary – combining other artistic disciplines such as theatre, video, and music. With accessibility and quality as key values, the company successfully integrates pleasure and humanity into their strong, expressive, and demanding pieces. Moreover, the distinct personalities and high caliber of its performers further add to the quality that is expected from the company and play a key role in maintaining the company’s reputation and influence in the dance world.</p><p>Among the artistic directors of the company who have greatly marked its evolution, company founder Geneviève Salbaing, driven by her visceral love of dance, led Ballets Jazz Montreal with passion and determination for over 20 years. Upon his appointment as artistic director in 1998, Louis Robitaille, reoriented the company towards an audience curious to discover new choreographic forms. In June 2021, Alexandra Damiani took over the artistic direction and will carry out the company’s mission and vision into the future.</p><p>Through their productions, performances, and educational activities, Ballets Jazz Montreal encourages discovery, stimulates imagination, and shares their passion for this discipline to all its audiences – both local and abroad. With more than 2,600 performances in 68 countries and an audience of over 2.8 million, Ballets Jazz Montréal is considered one of the world’s leading ambassadors of Quebec dance and artistic vitality.</p><p>In 2016, the Prix Rideau Hommage was awarded to the company and its artistic director at the time, Louis Robitaille, in recognition of BJM’s impact and continued presence on Quebec stages.</p><p>In 2020, the company received the Prix de la danse de Montréal for the category of international dissemination presented by CINARS.</p><p>In this 2021-2022 season, the company celebrates 50 years of creating, exploring, boundary pushing, and connecting with its audiences.</p>";
   schema:eventStatus schema:EventCancelled;
   schema:location performance-space:555;
   schema:organizer presenter:160;
@@ -997,21 +983,7 @@ tour:1613-834 a schema:Event;
 tour:1614-838 a schema:Event;
   schema:name "BJM Mixed Repertoire";
   schema:startDate "2023-10-27T20:00:00"^^xsd:dateTime;
-  schema:description """<p>Ballets Jazz Montreal is a contemporary dance repertory company, which, under the artistic direction of Alexandra Damiani, creates, produces, and presents on local, national, and international stages.</p>
-
-<p>The company engages internationally renowned choreographers to develop their own research in line with the company’s identity and generates a repertoire that is both exclusive to the company and accessible to all audiences. The company’s impressive roster of talented and influential choreographers includes Crystal Pite, Aszure Barton, Mauro Bigonzetti, Andonis Foniadakis, Itzik Galili, Annabelle Lopez Ochoa, Barak Marshall, Benjamin Millepied, Ihsan Rustem, Anne Plamondon and Juliano Nunes, to name a few. As an ambassador of Quebec dance to the world, Ballets Jazz Montreal offers an artistic product that is explosive, original, accessible, and noted for the excellence of its performance.</p>
-
-<p>All of Ballet Jazz Montreal’s work brings an element of humanity, fearlessness, and emotion in addition to the highly technical skill that each dance requires. Additionally, each piece is nuanced, multilayered and often multidisciplinary – combining other artistic disciplines such as theatre, video, and music. With accessibility and quality as key values, the company successfully integrates pleasure and humanity into their strong, expressive, and demanding pieces. Moreover, the distinct personalities and high caliber of its performers further add to the quality that is expected from the company and play a key role in maintaining the company’s reputation and influence in the dance world.</p>
-
-<p>Among the artistic directors of the company who have greatly marked its evolution, company founder Geneviève Salbaing, driven by her visceral love of dance, led Ballets Jazz Montreal with passion and determination for over 20 years. Upon his appointment as artistic director in 1998, Louis Robitaille, reoriented the company towards an audience curious to discover new choreographic forms. In June 2021, Alexandra Damiani took over the artistic direction and will carry out the company’s mission and vision into the future.</p>
-
-<p>Through their productions, performances, and educational activities, Ballets Jazz Montreal encourages discovery, stimulates imagination, and shares their passion for this discipline to all its audiences – both local and abroad. With more than 2,600 performances in 68 countries and an audience of over 2.8 million, Ballets Jazz Montréal is considered one of the world’s leading ambassadors of Quebec dance and artistic vitality.</p>
-
-<p>In 2016, the Prix Rideau Hommage was awarded to the company and its artistic director at the time, Louis Robitaille, in recognition of BJM’s impact and continued presence on Quebec stages.</p>
-
-<p>In 2020, the company received the Prix de la danse de Montréal for the category of international dissemination presented by CINARS.</p>
-
-<p>In this 2021-2022 season, the company celebrates 50 years of creating, exploring, boundary pushing, and connecting with its audiences.</p>""";
+  schema:description "<p>Ballets Jazz Montreal is a contemporary dance repertory company, which, under the artistic direction of Alexandra Damiani, creates, produces, and presents on local, national, and international stages.</p><p>The company engages internationally renowned choreographers to develop their own research in line with the company’s identity and generates a repertoire that is both exclusive to the company and accessible to all audiences. The company’s impressive roster of talented and influential choreographers includes Crystal Pite, Aszure Barton, Mauro Bigonzetti, Andonis Foniadakis, Itzik Galili, Annabelle Lopez Ochoa, Barak Marshall, Benjamin Millepied, Ihsan Rustem, Anne Plamondon and Juliano Nunes, to name a few. As an ambassador of Quebec dance to the world, Ballets Jazz Montreal offers an artistic product that is explosive, original, accessible, and noted for the excellence of its performance.</p><p>All of Ballet Jazz Montreal’s work brings an element of humanity, fearlessness, and emotion in addition to the highly technical skill that each dance requires. Additionally, each piece is nuanced, multilayered and often multidisciplinary – combining other artistic disciplines such as theatre, video, and music. With accessibility and quality as key values, the company successfully integrates pleasure and humanity into their strong, expressive, and demanding pieces. Moreover, the distinct personalities and high caliber of its performers further add to the quality that is expected from the company and play a key role in maintaining the company’s reputation and influence in the dance world.</p><p>Among the artistic directors of the company who have greatly marked its evolution, company founder Geneviève Salbaing, driven by her visceral love of dance, led Ballets Jazz Montreal with passion and determination for over 20 years. Upon his appointment as artistic director in 1998, Louis Robitaille, reoriented the company towards an audience curious to discover new choreographic forms. In June 2021, Alexandra Damiani took over the artistic direction and will carry out the company’s mission and vision into the future.</p><p>Through their productions, performances, and educational activities, Ballets Jazz Montreal encourages discovery, stimulates imagination, and shares their passion for this discipline to all its audiences – both local and abroad. With more than 2,600 performances in 68 countries and an audience of over 2.8 million, Ballets Jazz Montréal is considered one of the world’s leading ambassadors of Quebec dance and artistic vitality.</p><p>In 2016, the Prix Rideau Hommage was awarded to the company and its artistic director at the time, Louis Robitaille, in recognition of BJM’s impact and continued presence on Quebec stages.</p><p>In 2020, the company received the Prix de la danse de Montréal for the category of international dissemination presented by CINARS.</p><p>In this 2021-2022 season, the company celebrates 50 years of creating, exploring, boundary pushing, and connecting with its audiences.</p>";
   schema:eventStatus schema:EventCancelled;
   schema:location performance-space:296;
   schema:organizer presenter:279;
@@ -1033,21 +1005,7 @@ tour:1650-844 a schema:Event;
 tour:1652-845 a schema:Event;
   schema:name "BJM Mixed Repertoire";
   schema:startDate "2023-10-26T19:30:00"^^xsd:dateTime;
-  schema:description """<p>Ballets Jazz Montreal is a contemporary dance repertory company, which, under the artistic direction of Alexandra Damiani, creates, produces, and presents on local, national, and international stages.</p>
-
-<p>The company engages internationally renowned choreographers to develop their own research in line with the company’s identity and generates a repertoire that is both exclusive to the company and accessible to all audiences. The company’s impressive roster of talented and influential choreographers includes Crystal Pite, Aszure Barton, Mauro Bigonzetti, Andonis Foniadakis, Itzik Galili, Annabelle Lopez Ochoa, Barak Marshall, Benjamin Millepied, Ihsan Rustem, Anne Plamondon and Juliano Nunes, to name a few. As an ambassador of Quebec dance to the world, Ballets Jazz Montreal offers an artistic product that is explosive, original, accessible, and noted for the excellence of its performance.</p>
-
-<p>All of Ballet Jazz Montreal’s work brings an element of humanity, fearlessness, and emotion in addition to the highly technical skill that each dance requires. Additionally, each piece is nuanced, multilayered and often multidisciplinary – combining other artistic disciplines such as theatre, video, and music. With accessibility and quality as key values, the company successfully integrates pleasure and humanity into their strong, expressive, and demanding pieces. Moreover, the distinct personalities and high caliber of its performers further add to the quality that is expected from the company and play a key role in maintaining the company’s reputation and influence in the dance world.</p>
-
-<p>Among the artistic directors of the company who have greatly marked its evolution, company founder Geneviève Salbaing, driven by her visceral love of dance, led Ballets Jazz Montreal with passion and determination for over 20 years. Upon his appointment as artistic director in 1998, Louis Robitaille, reoriented the company towards an audience curious to discover new choreographic forms. In June 2021, Alexandra Damiani took over the artistic direction and will carry out the company’s mission and vision into the future.</p>
-
-<p>Through their productions, performances, and educational activities, Ballets Jazz Montreal encourages discovery, stimulates imagination, and shares their passion for this discipline to all its audiences – both local and abroad. With more than 2,600 performances in 68 countries and an audience of over 2.8 million, Ballets Jazz Montréal is considered one of the world’s leading ambassadors of Quebec dance and artistic vitality.</p>
-
-<p>In 2016, the Prix Rideau Hommage was awarded to the company and its artistic director at the time, Louis Robitaille, in recognition of BJM’s impact and continued presence on Quebec stages.</p>
-
-<p>In 2020, the company received the Prix de la danse de Montréal for the category of international dissemination presented by CINARS.</p>
-
-<p>In this 2021-2022 season, the company celebrates 50 years of creating, exploring, boundary pushing, and connecting with its audiences.</p>""";
+  schema:description "<p>Ballets Jazz Montreal is a contemporary dance repertory company, which, under the artistic direction of Alexandra Damiani, creates, produces, and presents on local, national, and international stages.</p><p>The company engages internationally renowned choreographers to develop their own research in line with the company’s identity and generates a repertoire that is both exclusive to the company and accessible to all audiences. The company’s impressive roster of talented and influential choreographers includes Crystal Pite, Aszure Barton, Mauro Bigonzetti, Andonis Foniadakis, Itzik Galili, Annabelle Lopez Ochoa, Barak Marshall, Benjamin Millepied, Ihsan Rustem, Anne Plamondon and Juliano Nunes, to name a few. As an ambassador of Quebec dance to the world, Ballets Jazz Montreal offers an artistic product that is explosive, original, accessible, and noted for the excellence of its performance.</p><p>All of Ballet Jazz Montreal’s work brings an element of humanity, fearlessness, and emotion in addition to the highly technical skill that each dance requires. Additionally, each piece is nuanced, multilayered and often multidisciplinary – combining other artistic disciplines such as theatre, video, and music. With accessibility and quality as key values, the company successfully integrates pleasure and humanity into their strong, expressive, and demanding pieces. Moreover, the distinct personalities and high caliber of its performers further add to the quality that is expected from the company and play a key role in maintaining the company’s reputation and influence in the dance world.</p><p>Among the artistic directors of the company who have greatly marked its evolution, company founder Geneviève Salbaing, driven by her visceral love of dance, led Ballets Jazz Montreal with passion and determination for over 20 years. Upon his appointment as artistic director in 1998, Louis Robitaille, reoriented the company towards an audience curious to discover new choreographic forms. In June 2021, Alexandra Damiani took over the artistic direction and will carry out the company’s mission and vision into the future.</p><p>Through their productions, performances, and educational activities, Ballets Jazz Montreal encourages discovery, stimulates imagination, and shares their passion for this discipline to all its audiences – both local and abroad. With more than 2,600 performances in 68 countries and an audience of over 2.8 million, Ballets Jazz Montréal is considered one of the world’s leading ambassadors of Quebec dance and artistic vitality.</p><p>In 2016, the Prix Rideau Hommage was awarded to the company and its artistic director at the time, Louis Robitaille, in recognition of BJM’s impact and continued presence on Quebec stages.</p><p>In 2020, the company received the Prix de la danse de Montréal for the category of international dissemination presented by CINARS.</p><p>In this 2021-2022 season, the company celebrates 50 years of creating, exploring, boundary pushing, and connecting with its audiences.</p>";
   schema:eventStatus schema:EventCancelled;
   schema:location performance-space:677;
   schema:organizer presenter:288;
@@ -1849,21 +1807,7 @@ tour:2048-962 a schema:Event;
 tour:2054-963 a schema:Event;
   schema:name "BJM Mixed Repertoire";
   schema:startDate "2023-10-28T20:00:00"^^xsd:dateTime;
-  schema:description """<p>Ballets Jazz Montreal is a contemporary dance repertory company, which, under the artistic direction of Alexandra Damiani, creates, produces, and presents on local, national, and international stages.</p>
-
-<p>The company engages internationally renowned choreographers to develop their own research in line with the company’s identity and generates a repertoire that is both exclusive to the company and accessible to all audiences. The company’s impressive roster of talented and influential choreographers includes Crystal Pite, Aszure Barton, Mauro Bigonzetti, Andonis Foniadakis, Itzik Galili, Annabelle Lopez Ochoa, Barak Marshall, Benjamin Millepied, Ihsan Rustem, Anne Plamondon and Juliano Nunes, to name a few. As an ambassador of Quebec dance to the world, Ballets Jazz Montreal offers an artistic product that is explosive, original, accessible, and noted for the excellence of its performance.</p>
-
-<p>All of Ballet Jazz Montreal’s work brings an element of humanity, fearlessness, and emotion in addition to the highly technical skill that each dance requires. Additionally, each piece is nuanced, multilayered and often multidisciplinary – combining other artistic disciplines such as theatre, video, and music. With accessibility and quality as key values, the company successfully integrates pleasure and humanity into their strong, expressive, and demanding pieces. Moreover, the distinct personalities and high caliber of its performers further add to the quality that is expected from the company and play a key role in maintaining the company’s reputation and influence in the dance world.</p>
-
-<p>Among the artistic directors of the company who have greatly marked its evolution, company founder Geneviève Salbaing, driven by her visceral love of dance, led Ballets Jazz Montreal with passion and determination for over 20 years. Upon his appointment as artistic director in 1998, Louis Robitaille, reoriented the company towards an audience curious to discover new choreographic forms. In June 2021, Alexandra Damiani took over the artistic direction and will carry out the company’s mission and vision into the future.</p>
-
-<p>Through their productions, performances, and educational activities, Ballets Jazz Montreal encourages discovery, stimulates imagination, and shares their passion for this discipline to all its audiences – both local and abroad. With more than 2,600 performances in 68 countries and an audience of over 2.8 million, Ballets Jazz Montréal is considered one of the world’s leading ambassadors of Quebec dance and artistic vitality.</p>
-
-<p>In 2016, the Prix Rideau Hommage was awarded to the company and its artistic director at the time, Louis Robitaille, in recognition of BJM’s impact and continued presence on Quebec stages.</p>
-
-<p>In 2020, the company received the Prix de la danse de Montréal for the category of international dissemination presented by CINARS.</p>
-
-<p>In this 2021-2022 season, the company celebrates 50 years of creating, exploring, boundary pushing, and connecting with its audiences.</p>""";
+  schema:description "<p>Ballets Jazz Montreal is a contemporary dance repertory company, which, under the artistic direction of Alexandra Damiani, creates, produces, and presents on local, national, and international stages.</p><p>The company engages internationally renowned choreographers to develop their own research in line with the company’s identity and generates a repertoire that is both exclusive to the company and accessible to all audiences. The company’s impressive roster of talented and influential choreographers includes Crystal Pite, Aszure Barton, Mauro Bigonzetti, Andonis Foniadakis, Itzik Galili, Annabelle Lopez Ochoa, Barak Marshall, Benjamin Millepied, Ihsan Rustem, Anne Plamondon and Juliano Nunes, to name a few. As an ambassador of Quebec dance to the world, Ballets Jazz Montreal offers an artistic product that is explosive, original, accessible, and noted for the excellence of its performance.</p><p>All of Ballet Jazz Montreal’s work brings an element of humanity, fearlessness, and emotion in addition to the highly technical skill that each dance requires. Additionally, each piece is nuanced, multilayered and often multidisciplinary – combining other artistic disciplines such as theatre, video, and music. With accessibility and quality as key values, the company successfully integrates pleasure and humanity into their strong, expressive, and demanding pieces. Moreover, the distinct personalities and high caliber of its performers further add to the quality that is expected from the company and play a key role in maintaining the company’s reputation and influence in the dance world.</p><p>Among the artistic directors of the company who have greatly marked its evolution, company founder Geneviève Salbaing, driven by her visceral love of dance, led Ballets Jazz Montreal with passion and determination for over 20 years. Upon his appointment as artistic director in 1998, Louis Robitaille, reoriented the company towards an audience curious to discover new choreographic forms. In June 2021, Alexandra Damiani took over the artistic direction and will carry out the company’s mission and vision into the future.</p><p>Through their productions, performances, and educational activities, Ballets Jazz Montreal encourages discovery, stimulates imagination, and shares their passion for this discipline to all its audiences – both local and abroad. With more than 2,600 performances in 68 countries and an audience of over 2.8 million, Ballets Jazz Montréal is considered one of the world’s leading ambassadors of Quebec dance and artistic vitality.</p><p>In 2016, the Prix Rideau Hommage was awarded to the company and its artistic director at the time, Louis Robitaille, in recognition of BJM’s impact and continued presence on Quebec stages.</p><p>In 2020, the company received the Prix de la danse de Montréal for the category of international dissemination presented by CINARS.</p><p>In this 2021-2022 season, the company celebrates 50 years of creating, exploring, boundary pushing, and connecting with its audiences.</p>";
   schema:eventStatus schema:EventCancelled;
   schema:location performance-space:625;
   schema:organizer presenter:274;
@@ -14961,46 +14905,42 @@ tour:8894-3426 a schema:Event;
   schema:workPerformed show:6227 .
 
 tour:8895-3428 a schema:Event;
-  schema:name "Joel Plaskett (duo or trio)";
+  schema:name "Joel Plaskett";
   schema:startDate "2024-11-03T19:30:00"^^xsd:dateTime;
   schema:description "<p>Album release tour</p>";
   schema:eventStatus schema:EventScheduled;
   schema:location performance-space:1045;
   schema:organizer presenter:265;
-  schema:performer artist:8214;
   schema:contributor network:10;
   schema:workPerformed show:8215 .
 
 tour:8896-3429 a schema:Event;
-  schema:name "Joel Plaskett (duo or trio)";
+  schema:name "Joel Plaskett";
   schema:startDate "2024-11-08T19:30:00"^^xsd:dateTime;
   schema:description "<p>Album release tour</p>";
   schema:eventStatus schema:EventScheduled;
   schema:location performance-space:2698;
   schema:organizer presenter:402;
-  schema:performer artist:8214;
   schema:contributor network:10;
   schema:workPerformed show:8215 .
 
 tour:8897-3430 a schema:Event;
-  schema:name "Joel Plaskett (duo or trio)";
+  schema:name "Joel Plaskett";
   schema:startDate "2024-11-07T19:30:00"^^xsd:dateTime;
   schema:description "<p>Album release tour</p>";
   schema:eventStatus schema:EventScheduled;
   schema:location performance-space:843;
   schema:organizer presenter:406;
-  schema:performer artist:8214;
   schema:contributor network:10;
   schema:workPerformed show:8215 .
 
 tour:8898-3431 a schema:Event;
-  schema:name "Joel Plaskett (duo or trio)";
+  schema:name "Joel Plaskett";
   schema:startDate "2024-11-01T19:30:00"^^xsd:dateTime;
   schema:description "<p>Album release tour</p>";
   schema:eventStatus schema:EventScheduled;
   schema:location performance-space:1230;
   schema:organizer presenter:955;
-  schema:performer artist:8214;
   schema:contributor network:10;
   schema:workPerformed show:8215 .
 
@@ -15429,6 +15369,7 @@ tour:9005-3539 a schema:Event;
   schema:name "Jully Black";
   schema:startDate "2025-02-07T20:00:00"^^xsd:dateTime;
   schema:eventStatus schema:EventScheduled;
+  a schema:Event;
   schema:location performance-space:230;
   schema:organizer presenter:161;
   schema:performer artist:5388;
@@ -16575,13 +16516,12 @@ tour:9260-3766 a schema:Event;
   schema:workPerformed show:6529 .
 
 tour:9262-3767 a schema:Event;
-  schema:name "Joel Plaskett (duo or trio)";
+  schema:name "Joel Plaskett";
   schema:startDate "2024-10-29T19:30:00"^^xsd:dateTime;
   schema:description "<p>Album release tour</p>";
   schema:eventStatus schema:EventScheduled;
   schema:location performance-space:1869;
   schema:organizer presenter:401;
-  schema:performer artist:8214;
   schema:contributor network:10;
   schema:workPerformed show:8215 .
 
@@ -18862,11 +18802,11 @@ tour:9790-4123 a schema:Event;
   schema:name "Great Canadian Roadtrip 2.0";
   schema:startDate "2025-03-08T19:30:00"^^xsd:dateTime;
   schema:description "<p>Since forming in 1994, award-winning country duo Doc Walker, composed of Chris Thorsteinson and Dave Wasyliw, has become one of Canada’s most beloved country music acts. Over nearly three decades, the pair has won a JUNO Award, 14 Canadian Country Music Association Awards, and had 21 Top 10 Canadian country radio singles, eight #1 CMT videos, and millions of streams. </p><p></p><p>Doc Walker’s unshakable creative partnership and drive to explore new musical approaches has remained since the 2001 release of their breakthrough album, <a href=\"https://open.spotify.com/album/6ONPDE0BwQmcVRt7Ja499s\" target=\"_blank\"><em>Curve</em></a>. The duo is excited to share their new music and classic hits with fans again as they prepare to return to the stage this fall.  </p><p> </p><p>Two-time CCMA Male Vocalist of the Year award winner Jason McCoy is also eager to perform on The Great Canadian Roadtrip tour. As a 25-year veteran of the entertainment industry and frontman of one of the best-selling bands in Canadian country music history, <a href=\"https://www.theroadhammers.ca/\" target=\"_blank\">The Road Hammers</a>, Jason appears to be the king of reinvention. Since setting out at the age of 19 to follow his own path to stardom, Jason has racked up multiple CCMA and CMA awards along the way in addition to a Gold-certified album and CMA Global Artist Award (Nashville CMA). </p><p> </p><p>Ever-engaging and entertaining, Jason has become an all-round entertainer, from voicing the nationally syndicated Country Radio show <em>Sounds Canadian</em> (2007-2010), to stepping in front of the camera as host of <em>Smashtown </em>(CMT Canada/USA), two seasons of CMT’s <em>Pet Heroes</em> (2010/2011), and Jason McCoy <em>Eats America</em>. </p><p> </p><p>Also joining the tour's epic lineup is one of Canada’s most recognized and awarded female country singers, Michelle Wright. In 1992 she became the first Canadian artist in the modern era of country music to have a Top 10 hit in America, a #1 video on CMT‐USA, and to win a major US music industry award (the Academy of Country Music Top New Female Vocalist Award in 1992). </p><p> </p><p>Michelle has graced concert stages around the world and accepted more than forty major awards, including her 2011 induction into the Canadian Country Music Hall of Fame. In 2022, she released her latest studio project, <a href=\"https://open.spotify.com/album/1WZzoVlzSUTxrfa5ApTHw9\" target=\"_blank\"><em>Milestone</em></a> and celebrated the 30th anniversary of her hit album, <a href=\"https://open.spotify.com/album/5xZavpd0zMNtZZtzInKbdW\" target=\"_blank\"><em>Now & Then</em></a>. </p>";
-  a schema:Event;
   schema:eventStatus schema:EventScheduled;
   schema:location performance-space:806;
   schema:organizer presenter:745;
   schema:performer artist:1411;
+  a schema:Event;
   schema:contributor network:692;
   schema:workPerformed show:9653 .
 
@@ -20380,12 +20320,12 @@ tour:10790-4445 a schema:Event;
   schema:organizer presenter:142;
   schema:performer artist:1076;
   schema:contributor network:9;
-  a schema:Event;
   schema:workPerformed show:1077 .
 
 tour:10804-4457 a schema:Event;
   schema:name "Strumbellas";
   schema:startDate "2024-12-04T20:00:00"^^xsd:dateTime;
+  a schema:Event;
   schema:description "<p>Alt country/farm emo/gothic folk</p>";
   schema:eventStatus schema:EventScheduled;
   schema:location performance-space:230;
@@ -22018,11 +21958,11 @@ tour:14520-4759 a schema:Event;
 
 tour:14549-4771 a schema:Event;
   schema:name "Men Of The Deeps";
-  a schema:Event;
   schema:startDate "2026-04-28T14:00:00"^^xsd:dateTime;
   schema:description "<p>The Men of the Deeps is a choir of working and retired coal miners from the island of Cape Breton in Nova Scotia, Canada. Organized in 1966 as part of Cape Breton’s contribution to Canada’s Centennial Year (1967), the group’s inception was an effort by the people of Cape Breton to preserve in song some of the rich folklore of that island’s coal mining communities.</p><p>Since 1967 the group has been singing of the work and lifestyle of the Cape Breton coal miner to audiences across the world with performances throughout most of Canada. In 1976 they became the first Canadian performing group to tour the People’s Republic of China after diplomatic relations between the two nations were restored in 1972. September of 1999 the men traveled to Kosovo in the former Republic of Yugoslavia at the request of Canada’s Department of Foreign Affairs. Tours have brought the choir as far north as the Ekati diamond mines in the Northwest Territories, and as far south as Arizona, Alabama, Florida and the Appalachian coal mining communities of Kentucky, Virginia and Pennsylvania. In September 2008 the choir was invited to perform in Las Vegas Nevada at the international MineExpo conference where sold out audiences enjoyed their performances over the course of six consecutive nights. In addition, some of the group’s interesting concert tours have included two visits to the United States for performances before the United Mine Workers of America at their conventions in Cincinnati, Ohio and Denver, Colorado. In their own country the men have toured the mining communities of Labrador and Northern Manitoba; they have sung in most major centres across Canada and countless smaller towns from coast to coast.</p><p>The musical repertoire of the Men of the Deeps is gathered from mining communities around the world. Many of the group’s songs are “home grown” – composed by contemporary Cape Breton bards, or traditional songs which trace their roots to their Celtic fore bearers in the old country. Professor O’Donnell has become an expert on coal mining songs in Canada, and published a major collection entitled And Now The Fields Are Green: A Collection of Coal Mining Songs in Canada (Sydney, Nova Scotia; University College of Cape Breton Press: 1992).</p><p>To belong to the singing group a man must have worked in the mine. The ages of the men range from the mid-thirties to the upper-seventies. A special sense of authenticity is given to the group by the presence of several retired coal miners who recall vividly the days when coal miners were looked upon as “second class” citizens, forced to eke out a living mining coal in hazardous conditions while their lives were almost entirely dependent upon the company.</p><p>Today the Men of the Deeps are more than a singing group -it is a social institution. There is a camaraderie amongst the members of the group that carries over to their audiences wherever they perform. Clad in coveralls and hard hats, they make an impressive impact when they enter a concert hall in total darkness with only the lamps on their helmets for light.</p>";
   schema:eventStatus schema:EventScheduled;
   schema:location performance-space:143;
+  a schema:Event;
   schema:organizer presenter:142;
   schema:performer artist:778;
   schema:contributor network:9;
@@ -24996,7 +24936,6 @@ tour:16083-5135 a schema:Event;
 
 tour:16084-5136 a schema:Event;
   schema:name "The Dreamboats";
-  a schema:Event;
   schema:startDate "2026-02-08T19:00:00"^^xsd:dateTime;
   schema:description """Modern. Retro. Revival. The Dreamboats are creating a sound that is equal parts Chuck Berry & The Wonders.
 
@@ -25005,6 +24944,7 @@ tour:16084-5136 a schema:Event;
 <p>Their on-stage antics are complimented by tales from their adventures on the road: from performing at the legendary Cavern Club in Liverpool (where the Beatles cut their teeth) to hearing how Rock n’ Roll came to Canada first-hand from the legendary Ronnie Hawkins to swimming in Elvis Presley’s pool! The Dreamboats are bringing back sounds from this timeless era forward for a new generation to discover</p>""";
   schema:eventStatus schema:EventScheduled;
   schema:location performance-space:299;
+  a schema:Event;
   schema:organizer presenter:286;
   schema:performer artist:15888;
   schema:contributor network:9;
@@ -26702,11 +26642,11 @@ tour:16619-5467 a schema:Event;
   schema:startDate "2026-01-27T12:15:00"^^xsd:dateTime;
   schema:description "<p>Part musical performance, part environmentalism and 100% fun, this show is fully interactive, featuring songs from Chris’ appearances on Mr. Dressup, YTV and CBC! Chris gets kids singing, dancing and talking about taking care of the Earth. For over a decade, Chris has taken his audience beyond the 3 R’s of ecology to a new level of understanding of our global connection to forests, air, water and animals. Chris is a Green Toronto Award of Excellence winner, and<br>created the world’s largest bicycle bell orchestra at Yonge-Dundas Square. Everyone leaves with the feeling that they can really make a difference!</p><p>Video: https://www.youtube.com/watch?v=PMdCAgMs8O4&feature=youtu.be</p>";
   schema:eventStatus schema:EventScheduled;
-  a schema:Event;
   schema:location performance-space:296;
   schema:organizer presenter:279;
   schema:performer artist:14430;
   schema:contributor network:9;
+  a schema:Event;
   schema:workPerformed show:14431 .
 
 tour:16619-5468 a schema:Event;
@@ -28486,11 +28426,11 @@ tour:16965-5699 a schema:Event;
   schema:name "AWOL, Rob Gee";
   schema:startDate "2026-03-14T19:30:00"^^xsd:dateTime;
   schema:description "<ul><li style=\"list-style-type:none;\" aria-level=\"1\"><strong>Metal never dies...</strong></li><li style=\"list-style-type:none;\" aria-level=\"1\">The story of two men in search of one last adventure.</li><li style=\"list-style-type:none;\" aria-level=\"1\"> </li><li style=\"list-style-type:none;\" aria-level=\"1\">Cyril doesn’t like old people, which is a shame because he is one. When he learns his estranged granddaughter, Lily, has her big break with her thrash metal band, Abscess, he and his friend Neville are determined to show up and support her. Neither of them will ever be the same again.</li></ul><p style=\"list-style-type:none;\"> </p><ul><li style=\"list-style-type:none;\" aria-level=\"1\"><em>“Rob Gee and Jon Paterson are comic gold… they bring genuine warmth to the satire, making it a pleasure to watch from start to finish.”</em> Edmonton Journal, Alberta ★★★★★</li></ul>";
-  a schema:Event;
   schema:eventStatus schema:EventScheduled;
   schema:location performance-space:7707;
   schema:organizer presenter:4050;
   schema:performer artist:24077;
+  a schema:Event;
   schema:contributor network:3901;
   schema:workPerformed show:10271 .
 
@@ -29696,11 +29636,11 @@ tour:17520-5927 a schema:Event;
 tour:17521-5929 a schema:Event;
   schema:name "Silly Billy - The Chimera Project";
   schema:startDate "2025-10-19T14:00:00"^^xsd:dateTime;
-  a schema:Event;
   schema:description "<p>Silly Billy, a dance piece for young audiences, for grades K - 4.</p><p>Silly Billy is about a buffalo that wants to become a unicorn. Billy, a rare white-buffalo unhappy with his uniqueness, embarks on a quest to find a magical unicorn with the hope of achieving his greatest dream and to emulate this magnificent creature. Through adventures, obstacles, misunderstandings and mishaps, Billy is surprised to discover his own self-worth and embraces his identity, taking his place alongside the mythical Unicorn as the legendary great white buffalo of the plains. </p><p>The performance includes classical ballet, traditional hoop-dancing, puppetry, and loads of shenanigans. </p><p>HOW IT WAS CREATED Silly Billy was created in 2021, with the input of elder Shirley Horn, directed by by Malgorzata Nowacka-May and choreographed esteemed hoop dance artist Arik Pipe and contemporary dance artist Amy Hampton. The show has reached over 10,000 young people across Ontario, Québec, and the Maritimes since the creation of this work.</p><p> We'll have all the technical equipment we need, and will only need a few electrical outlets/extension cords.</p><p>NEW trailer: https://vimeo.com/890960219/365eec8a3f?share=copy&fbclid=IwAR3XYTiHXUM9S9bwbtRc9DlWUFYsjzz1QjIt82-V2jTiVklvBM_NzQC3Vr4</p><p>Full length video: <a href=\"https://vimeo.com/890942752?share=copy&fbclid=IwAR25j8OQI6O6gRUpjQgm11EnSKLJs0Ah54EgsZHBtGDXnGWsjxXmvpbyXpc\" target=\"_blank\" data-saferedirecturl=\"https://www.google.com/url?q=https://vimeo.com/890942752?share%3Dcopy%26fbclid%3DIwAR25j8OQI6O6gRUpjQgm11EnSKLJs0Ah54EgsZHBtGDXnGWsjxXmvpbyXpc&source=gmail&ust=1701786536770000&usg=AOvVaw1Pe5UdSc2IyRoZIVhEd7ch\">https://vimeo.com/890942752?share=copy&fbclid=IwAR25j8OQI6O6gRUpjQgm11EnSKLJs0Ah54EgsZHBtGDXnGWsjxXmvpbyXpc</a></p>";
   schema:eventStatus schema:EventScheduled;
   schema:location performance-space:3456;
   schema:organizer presenter:2493;
+  a schema:Event;
   schema:performer artist:5489;
   schema:contributor network:9;
   schema:workPerformed show:6670 .
@@ -30977,12 +30917,12 @@ tour:17756-6199 a schema:Event;
   schema:organizer presenter:285;
   schema:performer artist:17751;
   schema:contributor network:9;
-  a schema:Event;
   schema:workPerformed show:17748 .
 
 tour:17756-6200 a schema:Event;
   schema:name "PINKALICIOUS The Musical";
   schema:startDate "2025-11-06T18:00:00"^^xsd:dateTime;
+  a schema:Event;
   schema:description "<p>Pinkalicious can't stop eating pink cupcakes despite warnings from her parents. Her pink indulgence lands her at the doctor's office with Pinkititis, an affliction that turns her pink from head to toe - a dream come true for this pink loving enthusiast. But when her hue goes too far, only Pinkalicious can figure out a way to get out of this predicament.<br>Book & Lyrics by Elizabeth Kann & Victoria Kann<br>Music & Lyrics by John Gregor<br>Directed by Teresa K. Pond</p><p>Video: <a href=\"https://youtu.be/XE8T8RyCBIE\">https://youtu.be/XE8T8RyCBIE</a></p><p>ALL assets for the show: <a href=\"https://www.pinkaliciousthemusical.com/tour/presenter/\">https://www.pinkaliciousthemusical.com/tour/presenter/</a> <br> </p>";
   schema:eventStatus schema:EventScheduled;
   schema:location performance-space:37;
@@ -32267,7 +32207,6 @@ tour:19177-6553 a schema:Event;
   schema:organizer presenter:160;
   schema:performer artist:6719;
   schema:contributor network:9;
-  a schema:Event;
   schema:workPerformed show:15694 .
 
 tour:19181-6554 a schema:Event;
@@ -33524,12 +33463,13 @@ tour:21014-6817 a schema:Event;
   schema:contributor network:9;
   schema:workPerformed show:20999 .
 
-tour:21015-6818 a schema:Event, schema:Event;
+tour:21015-6818 a schema:Event;
   schema:name "Christmas Celebration Tour";
   schema:startDate "2026-11-19T19:30:00"^^xsd:dateTime;
   schema:description "<p>BIOGRAPHY During a career that has spanned more than 25 years, Susan Aglukark’s journey as a singer-songwriter has led her to reflect on who she is, where she comes from and the importance of discovery – discovery of history, culture and self. Susan is the first Inuk artist to win a Juno (3) and a Governor General’s Performing Arts Award for lifetime artistic achievement, she is an officer of the Order of Canada, holds several Honourary Doctorate degrees and has held command performances; but Susan also acknowledges the path has not been easy. </p><p><em>“Here I was, living a life I never imagined, but I was struggling to understand who I was. There was no opportunity growing up to learn about who we were, the Inuit, from our own perspective. In essence, we were institutionalized by being told who we were, how we would live and when you are told a story for so long, you learn to believe it,” </em>explains Susan. </p><p>During the past 25 years of reflection and songwriting, Susan kept coming back to one area of profound knowing, the Inuit are an extraordinary people deeply grounded in a culture forged by their Ancestors, their journey is what shaped them. <em>“Their life experience is the foundation on which our precepts of determination, adaptability and love for life are built, they began the journey to our present-day Nunavut.” </em>(Susan’s Walrus Talks comments) </p><p><em>“The conversations around reconciliation have provided an opportunity to begin to re-write our narrative. The Indigenous people in Canada come from highly organized societies built on knowledge, process and organization – without which none of us would have survived.”</em> </p><p>For Susan, art has played a significant role in her healing journey and in the re-writing of her narrative, she believes it plays an important role for indigenous youth who are dealing with contemporary identity issues today. <em> “Our children and youth are strong and resilient, they still believe very strongly in their culture, in Inuit or Indigenous culture, and they are still fighting every day to find their place.” “They need to be anchored to an identity and so much of those connections are in our ancestors and their stories and we have a duty and a responsibility to engage our children and youth in the process of connecting with and helping them write those stories.”</em> Susan has always been very open about how her own fears and personal trauma that left her disillusioned and disconnected. </p><p>Born in Arviat, Nunavut, her parents formative years were in traditional Inuit culture, her formative years were not traditional and were somewhat disconnected from her culture. Despite the success she experienced in the 1990s, by 1998 she was suffering from post-partum depression and found herself in a dark place in need of time to reflect and heal, what followed was the several years of reflection, healing and making deeper commitments to her singing/songwriting career. And so began what Susan calls her “awakening”. As she learned more about her culture and the strength and resilience of the Inuit who have been on this land for over 5,000 years, Susan was also engaging her own “inner artist” and falling in love with performing, sharing stories and singing. </p><p><em>“We have an extraordinary culture and an extraordinary past, we must embrace the opportunity to learn about our very own heroes, write those culture bridges and reframe who we are in today’s world.” </em></p><p>Through her music, Susan continues to share her experiences as an Inuk growing up in Nunavut, as well as the challenges faced by northern communities and Indigenous youth. Susan is actively involved in various projects to bring food and support to northern communities and in 2016 the Arctic Rose Foundation gained charitable status with a focus on helping youth in the north through art and other engaging creative projects.</p>";
   schema:eventStatus schema:EventScheduled;
   schema:location performance-space:580;
+  a schema:Event;
   schema:organizer presenter:285;
   schema:performer artist:4528;
   schema:contributor network:9;
@@ -34712,13 +34652,12 @@ tour:22278-7043 a schema:Event;
   schema:description "<p>‘Meet the Hatter’ is Joss Arnott Dance’s new dance and multimedia production that incorporates live performance and digital technologies to create the Hatter’s magical Wonderland using the power of his imagination.</p><p>Visually stunning and aimed for audiences 5+, this brand new show is currently in development and set to tour to mid-large scale venues from Autumn 2025 to coincide with our 15th anniversary.</p>";
   schema:eventStatus schema:EventScheduled;
   schema:location performance-space:290;
-  a schema:Event;
   schema:organizer presenter:278;
   schema:performer artist:24087;
   schema:contributor network:9;
   schema:workPerformed show:21416 .
 
-tour:22278-7294 a schema:Event;
+tour:22278-7294 a schema:Event, schema:Event;
   schema:name "Meet The Hatter";
   schema:startDate "2027-04-29T19:00:00"^^xsd:dateTime;
   schema:description "<p>‘Meet the Hatter’ is Joss Arnott Dance’s new dance and multimedia production that incorporates live performance and digital technologies to create the Hatter’s magical Wonderland using the power of his imagination.</p><p>Visually stunning and aimed for audiences 5+, this brand new show is currently in development and set to tour to mid-large scale venues from Autumn 2025 to coincide with our 15th anniversary.</p>";
@@ -35814,13 +35753,13 @@ tour:23557-7250 a schema:Event;
   schema:location performance-space:19114;
   schema:organizer presenter:18152;
   schema:performer artist:1638;
-  a schema:Event;
   schema:contributor network:9;
   schema:workPerformed show:1639 .
 
 tour:23559-7251 a schema:Event;
   schema:name "Ballet Kelowna - Macbeth & Mixed Repertoire";
   schema:startDate "2027-04-27T12:00:00"^^xsd:dateTime;
+  a schema:Event;
   schema:description "<p style=\"background-color:#ffffff;line-height:1.2;padding:0pt 0pt 18pt;\">Alysa Pires’ wildly successful theatrical ballet, Macbeth, explores the dark side of human nature. The timeless themes of ambition, power, and corruption that characterize William Shakespeare’s iconic tragedy infuse this high-stakes piece with drama and suspense. An original score of toil and trouble by Canadian composer Adam Sakiyama and stunning visuals by Okanagan artist Jane Everett set the scene for an exploration of psychological decay.</p><p><em>“Pires is a magician who seamlessly crafts a fresh, badass, impossibly electric story.”</em></p><p>~Attendee, Valaura Jones on Macbeth</p>";
   schema:eventStatus schema:EventScheduled;
   schema:location performance-space:19114;
@@ -38018,13 +37957,12 @@ tour:24360-7719 a schema:Event;
   schema:description "<p>The Lady Next Door tells the story of two neighbours who couldn’t be more different: Vana is quiet and orderly, while Huguette is loud, messy, and full of life. Their shared yard becomes the site of conflict—and eventually connection— as chaos gives way to laughter and friendship. With clowning, acrobatics, and irresistible humour, this charming female duo delivers a performance that is playful, heartfelt, and guaranteed to make audiences laugh out loud.</p><p>Link to Technical Rider: <a href=\"https://cdn.prod.website-files.com/5fb446743ce46d3cec2ebc9b/67ed568c5b435d467f23417a_The%20Lady%20Next%20Door_Technical%20Rider.pdf\" data-entity-type=\"external\">https://cdn.prod.website-files.com/5fb446743ce46d3cec2ebc9b/67ed568c5b435d467f23417a_The%20Lady%20Next%20Door_Technical%20Rider.pdf.</a></p><p>Link to Website: <a href=\"https://www.legrosorteil.com/spectacle/les-voisines\">https://www.legrosorteil.com/spectacle/les-voisines</a> </p><p>Link to Promotional Images: <a href=\"https://drive.google.com/drive/folders/1htS7ECZX-X6EHpenp3IW5QKqg-tPcAGy\">https://drive.google.com/drive/folders/1htS7ECZX-X6EHpenp3IW5QKqg-tPcAGy</a> </p><p>Link to Promotional Video: <a href=\"https://vimeo.com/797352476\">https://vimeo.com/797352476</a> </p>";
   schema:eventStatus schema:EventScheduled;
   schema:location performance-space:555;
-  a schema:Event;
   schema:organizer presenter:160;
   schema:performer artist:23351;
   schema:contributor network:9;
   schema:workPerformed show:23352 .
 
-tour:24360-7720 a schema:Event;
+tour:24360-7720 a schema:Event, schema:Event;
   schema:name "The Lady Next Door";
   schema:startDate "2026-12-07T10:30:00"^^xsd:dateTime;
   schema:description "<p>The Lady Next Door tells the story of two neighbours who couldn’t be more different: Vana is quiet and orderly, while Huguette is loud, messy, and full of life. Their shared yard becomes the site of conflict—and eventually connection— as chaos gives way to laughter and friendship. With clowning, acrobatics, and irresistible humour, this charming female duo delivers a performance that is playful, heartfelt, and guaranteed to make audiences laugh out loud.</p><p>Link to Technical Rider: <a href=\"https://cdn.prod.website-files.com/5fb446743ce46d3cec2ebc9b/67ed568c5b435d467f23417a_The%20Lady%20Next%20Door_Technical%20Rider.pdf\" data-entity-type=\"external\">https://cdn.prod.website-files.com/5fb446743ce46d3cec2ebc9b/67ed568c5b435d467f23417a_The%20Lady%20Next%20Door_Technical%20Rider.pdf.</a></p><p>Link to Website: <a href=\"https://www.legrosorteil.com/spectacle/les-voisines\">https://www.legrosorteil.com/spectacle/les-voisines</a> </p><p>Link to Promotional Images: <a href=\"https://drive.google.com/drive/folders/1htS7ECZX-X6EHpenp3IW5QKqg-tPcAGy\">https://drive.google.com/drive/folders/1htS7ECZX-X6EHpenp3IW5QKqg-tPcAGy</a> </p><p>Link to Promotional Video: <a href=\"https://vimeo.com/797352476\">https://vimeo.com/797352476</a> </p>";
@@ -40220,12 +40158,12 @@ tour:25013-8240 a schema:Event;
   schema:startDate "2027-02-02T10:00:00"^^xsd:dateTime;
   schema:description "ILL-ABILITIES™ is an International Breakdance Crew comprised of seven active members from around the world:<ul><li>Redouan “Redo” Ait Chitt (The Netherlands)</li><li>Sergio “Checho” Carvajal (Chile)</li><li>Jung Soo \"Krops\" Lee (South Korea)</li><li>Jacob “Kujo” Lyons (U.S.A)</li><li>Lucas \"Perninha\" Machado (Brazil)</li><li>Luca “Lazylegz” Patuelli (Canada)</li><li>Samuel Henrique \"Samuka\" da Silveira Lima (Brazil) </li></ul><p>This crew originated from an idea by Montreal-based dancer/motivational speaker Luca “Lazylegz” Patuelli to create an all-star team of some of the world’s best differently-abled dancers. ILL-ABILITIES™ was officially formed in 2007, with four founding members Lazyegz, Tommy Guns, Kujo, and Checho whose goal was to compete and perform internationally showing the world that anything is possible.</p><p>The crew gets its name from the standard in hip-hop culture of using a negative term to refer to something positive. Examples of this can be heard in studios or at competitions where dancers compliment each other by saying they were bad, nasty or mean. The “ill” in ILL-ABILITIES™ does not refer to “sick” or “unwell” but rather to incredible, amazing, intricate, talent.</p><p>Rather than seeing the negative limitations of “disability”, this crew focuses on their positive, or “ill”, abilities.</p><p>Once they started performing together, the dancers of ILL-ABILITIES™ quickly realized their potential to inspire audience members with their positive attitudes and unique dance moves so they expanded their goal.</p><p>Today, ILL-ABILITIES™ spreads positive thinking by sharing their stories with motivational entertainment programs and theatrical dance performances worldwide.</p><p>Definition:</p><p>ILL-A•bil•i•ty [‘il-ə-ˈbi-lə-tē] –  noun, plural ILL-A•bil•i•ties~</p><p>» an adaptation of power, strength, and creativity.<br>» believing in yourself ~ to accomplish anything you set your mind to.<br>» creating opportunities from challenges.<br>» exploiting your capabilities ~ to live life to the fullest potential.<br>» NO EXCUSES, NO LIMITS.</p><p>Video: <a href=\"https://www.youtube.com/watch?v=U8htBtRBtIs\" target=\"_blank\" data-saferedirecturl=\"https://www.google.com/url?q=https://www.youtube.com/watch?v%3DU8htBtRBtIs&source=gmail&ust=1731089822188000&usg=AOvVaw2Xz743kle9A1JOSIt7B6Nl\">https://www.youtube.com/watch?v=U8htBtRBtIs</a></p>";
   schema:eventStatus schema:EventScheduled;
-  a schema:Event;
   schema:location performance-space:297;
   schema:organizer presenter:284;
   schema:performer artist:1298;
   schema:contributor network:9;
-  schema:workPerformed show:1299 .
+  schema:workPerformed show:1299;
+  a schema:Event .
 
 tour:25013-8241 a schema:Event;
   schema:name "No Excuses, No Limits";
@@ -41318,14 +41256,14 @@ tour:25373-8481 a schema:Event;
   schema:location performance-space:143;
   schema:organizer presenter:142;
   schema:contributor network:9;
-  schema:workPerformed show:25315;
-  a schema:Event .
+  schema:workPerformed show:25315 .
 
 tour:25374-8482 a schema:Event;
   schema:name "Gowan";
   schema:startDate "2027-04-24T20:00:00"^^xsd:dateTime;
   schema:eventStatus schema:EventScheduled;
   schema:location performance-space:296;
+  a schema:Event;
   schema:organizer presenter:279;
   schema:performer artist:8832;
   schema:contributor network:9;

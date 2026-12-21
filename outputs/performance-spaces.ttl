@@ -3797,7 +3797,7 @@ performance-space:35842 a schema:Place;
   schema:maximumAttendeeCapacity "604" .
 
 presenter:29636 a schema:Organization;
-  schema:location performance-space:35868, performance-space:35869;
+  schema:location performance-space:35868, performance-space:35869, performance-space:36481;
   schema:name "Arts On" .
 
 performance-space:35868 a schema:Place;
@@ -3889,3 +3889,97 @@ performance-space:36205 a schema:Place;
 performance-space:36206 a schema:Place;
   schema:name "Rolston Recital Hall";
   schema:maximumAttendeeCapacity "220" .
+
+presenter:34313 a schema:Organization;
+  schema:location performance-space:36230, performance-space:36243;
+  schema:name "Luminato Festival" .
+
+performance-space:36230 a schema:Place;
+  schema:name "The Fleck at Harbourfront Centre Theatre";
+  schema:sameAs wd:Q126485938, adr:K2-7046;
+  schema:maximumAttendeeCapacity "350" .
+
+presenter:36176 a schema:Organization;
+  schema:location performance-space:36231;
+  schema:name "Vancouver Folk Music Festival" .
+
+performance-space:36231 a schema:Place;
+  schema:name "Vancouver Folk Music Festival";
+  schema:maximumAttendeeCapacity "10000" .
+
+performance-space:36243 a schema:Place;
+  schema:name "The Corleck";
+  schema:maximumAttendeeCapacity "140" .
+
+presenter:36177 a schema:Organization;
+  schema:location performance-space:36254, performance-space:36255;
+  schema:name "Casteliers" .
+
+performance-space:36254 a schema:Place;
+  schema:name "Auditorium Paul-André-Michaud de l'École secondaire Paul-Gérin-Lajoie-d'Outremont";
+  schema:maximumAttendeeCapacity "298" .
+
+performance-space:36255 a schema:Place;
+  schema:name "Théâtre du Vieux-Terrebonne - Salle Desjardins";
+  schema:maximumAttendeeCapacity "656" .
+
+presenter:35653 a schema:Organization;
+  schema:location performance-space:36257, performance-space:36259;
+  schema:name "PuSh International Performing Arts Festival" .
+
+performance-space:36257 a schema:Place;
+  schema:name "Scotiabank Dance Centre";
+  schema:sameAs wd:Q127127168, adr:K2-5158;
+  schema:maximumAttendeeCapacity "154" .
+
+performance-space:36259 a schema:Place;
+  schema:name "Performance Works";
+  schema:maximumAttendeeCapacity "155" .
+
+presenter:35618 a schema:Organization;
+  schema:location performance-space:36325;
+  schema:name "Home County Folk League" .
+
+performance-space:36325 a schema:Place;
+  schema:name "London Brewing Co-operative";
+  schema:sameAs wd:Q131699616, adr:K2-5584;
+  schema:maximumAttendeeCapacity "100" .
+
+presenter:36420 a schema:Organization;
+  schema:location performance-space:36421;
+  schema:name "Aramusique" .
+
+performance-space:36421 a schema:Place;
+  schema:name "Théâtre Alphonse-Desjardins";
+  schema:sameAs wd:Q124673651, adr:K16-294;
+  schema:maximumAttendeeCapacity "350" .
+
+presenter:36423 a schema:Organization;
+  schema:location performance-space:36424;
+  schema:name "Empress Theatre Society" .
+
+performance-space:36424 a schema:Place;
+  schema:name "Empress Theatre";
+  schema:sameAs wd:Q37777923, adr:K2-6470;
+  schema:maximumAttendeeCapacity "316" .
+
+presenter:36426 a schema:Organization;
+  schema:location performance-space:36428;
+  schema:name "Forest City Irish Fest" .
+
+performance-space:36428 a schema:Place;
+  schema:name "Forest City Irish Fest";
+  schema:maximumAttendeeCapacity "4000" .
+
+performance-space:36481 a schema:Place;
+  schema:name "Burnett Church";
+  schema:maximumAttendeeCapacity "420" .
+
+presenter:36483 a schema:Organization;
+  schema:location performance-space:36484;
+  schema:name "Le Vivier" .
+
+performance-space:36484 a schema:Place;
+  schema:name "Espace Orange de l'édifice Wilder";
+  schema:sameAs wd:Q111740830, adr:K2-6176;
+  schema:maximumAttendeeCapacity "158" .
